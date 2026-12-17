@@ -24,7 +24,7 @@ Un carrusel de categorías de fotografía (Landscapes, Portrait, Abstract, Sport
 
 ## 2. Entrada animada para una invitación web
 
-![Invitación con animación de entrada](capturas/invitacion-scroll.gif)
+![Invitación con animación de entrada](capturas/entrada.gif)
 
 **[Ver prototipo](https://www.figma.com/proto/WDXrVhWEt7uHgUMnB4DOKc/Prototipo02?node-id=1-2&starting-point-node-id=1%3A2)** · Interacción: **dar clic** para avanzar entre secciones.
 
@@ -34,7 +34,7 @@ Prototipo de la portada de una invitación de cumpleaños. Con cada clic, el nom
 
 ## 3. Invitación de boda con animación de objetos
 
-![Invitación de boda animada](capturas/boda.gif)
+![Invitación de boda animada](capturas/objeto.gif)
 
 **[Ver prototipo](https://www.figma.com/proto/pt0pWnHsoQOctROVPXlfMe/Prototipo01?node-id=1-6&starting-point-node-id=1%3A6)** · Interacción: **avanzar con el teclado** (flechas).
 
